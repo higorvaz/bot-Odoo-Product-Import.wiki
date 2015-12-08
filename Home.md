@@ -3,7 +3,8 @@ Welcome to the bot-Odoo-Product-Import wiki!
 #Requirements Firefox
 1. Install Selenium IDE Firefox Addon
 2. Install the Addon extensions (datadriven.js, generate-random.js, goto_sel_ide.js and user-extensions.js)
-
+3. Prepare a simple select of the products and generate a html table, for this I used HeidiSQL where the bot will find the products informations
+4. Edit robo.plusti#L26 and inform the quantity of the products to loop through
 
 #Requirements Odoo
 1. Install the Inventory App
@@ -11,7 +12,12 @@ Welcome to the bot-Odoo-Product-Import wiki!
 3. Create or import product categories with a simple CSV file (On Inventory and POS apps).
 4. The Odoo must have been set to English default language, as the commands look for some terms to work
 
+
 PAY ATTENTION : This bot is intended to use in a clean and fresh Odoo install, it is NOT securely to use in a production database!
 
 #RUNNING
 Just open the Selenium IDE and open the file: robo.plusti and click on play button.
+
+
+QUESTIONS MAYBE ANSWERED BY THE ISSUES PAGE.
+Thanks and peace from Brazil
