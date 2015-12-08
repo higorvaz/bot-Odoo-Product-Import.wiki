@@ -8,7 +8,7 @@ Welcome to the bot-Odoo-Product-Import wiki!
 #Requirements Odoo
 1. Install the Inventory App
 2. Install the Point of Sale app
-3. Create or import product categories with a simple CSV file.
+3. Create or import product categories with a simple CSV file (On Inventory and POS apps).
 4. The Odoo must have been set to English default language, as the commands look for some terms to work
 
 PAY ATTENTION : This bot is intended to use in a clean and fresh Odoo install, it is NOT securely to use in a production database!
