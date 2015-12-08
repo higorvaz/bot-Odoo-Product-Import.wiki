@@ -13,3 +13,5 @@ Welcome to the bot-Odoo-Product-Import wiki!
 
 PAY ATTENTION : This bot is intended to use in a clean and fresh Odoo install, it is NOT securely to use in a production database!
 
+#RUNNING
+Just open the Selenium IDE and open the file: robo.plusti and click on play button.
