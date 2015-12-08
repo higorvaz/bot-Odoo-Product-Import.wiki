@@ -2,7 +2,14 @@ Welcome to the bot-Odoo-Product-Import wiki!
 
 #Requirements Firefox
 1. Install Selenium IDE Firefox Addon
-2. Install the Addon extensions ()
+2. Install the Addon extensions (datadriven.js, generate-random.js, goto_sel_ide.js and user-extensions.js)
+
 
 #Requirements Odoo
-1. Create or import product categories with a simple CSV file.
+1. Install the Inventory App
+2. Install the Point of Sale app
+3. Create or import product categories with a simple CSV file.
+4. The Odoo must have been set to English default language, as the commands look for some terms to work
+
+PAY ATTENTION : This bot is intended to use in a clean and fresh Odoo install, it is NOT securely to use in a production database!
+
