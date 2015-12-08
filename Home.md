@@ -1,8 +1,14 @@
 Welcome to the bot-Odoo-Product-Import wiki!
 
+In this project we can quickly add products to an Odoo latest version with image, quantity, price, cost, category, reference, EAN and weight informations.
+
+Screencast
+https://www.youtube.com/watch?v=7eI1tEW_WaE
+
 #Requirements Firefox
 1. Install Selenium IDE Firefox Addon
 2. Install the Addon extensions (datadriven.js, generate-random.js, goto_sel_ide.js and user-extensions.js)
+![Selenium IDE extensions](https://raw.githubusercontent.com/higorvaz/bot-Odoo-Product-Import/master/artfacts/Selenium-extensions.png)
 3. Prepare a simple select of the products and generate a html table, for this I used HeidiSQL where the bot will find the products informations
 4. Edit robo.plusti#L26 and inform the quantity of the products to loop through
 
