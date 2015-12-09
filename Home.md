@@ -11,6 +11,9 @@ https://www.youtube.com/watch?v=7eI1tEW_WaE
 ![Selenium IDE extensions](https://raw.githubusercontent.com/higorvaz/bot-Odoo-Product-Import/master/artfacts/Selenium-extensions.png)
 3. Prepare a simple select of the products and generate a html table, for this I used HeidiSQL where the bot will find the products informations
 4. Edit robo.plusti#L26 and inform the quantity of the products to loop through
+5. Edit robo.plusti#L36 and inform the link with the database name
+6. Edit robo.plusti#L62 and inform Odoo email/username
+7. Edit robo.plusti#L67 and inform Odoo password
 
 #Requirements Odoo
 1. Install the Inventory App
