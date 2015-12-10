@@ -27,6 +27,9 @@ PAY ATTENTION : This bot is intended to use in a clean and fresh Odoo install, i
 #RUNNING
 Just open the Selenium IDE and open the file: robo.plusti and click on play button.
 
+It is possible to adjust some commands in order to work properly according your Apps installed.
+Just open an Issue and we will help you run link the screencast above.
+
 
 QUESTIONS MAYBE ANSWERED BY THE ISSUES PAGE.
 Thanks and peace from Brazil
